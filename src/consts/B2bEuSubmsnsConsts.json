@@ -1,0 +1,18 @@
+{
+  "appName": "CT(Candidates Tracking) Portal Partners - B2B End Users / Candidates / Applicants Submissions API Service",
+  "license": "Copyright (C) SkillworksIT Solutions Pvt Ltd - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by Skillworks IT <contact@skillworksit.com>, Aug 2024",
+  "uType": "B2B User",
+  "uniq": {
+    "subIdErr": "Submission Already Exists"
+  },
+  "status": "Active",
+  "utApp": "App",
+  "utech": "Tech",
+  "utm": "Management",
+  "sa": "Super Admin",
+  "mstatus": {
+    "sc": "Scheduled",
+    "cl": "Cancelled",
+    "ct": "Completed"
+  }
+}

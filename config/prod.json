@@ -1,0 +1,30 @@
+{
+    "license": "Copyright (C) SkillworksIT Solutions Pvt Ltd - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by SkillworksIT <contact@skillworksit.com>, Aug 2024",
+    "mongoDBConnection": "mongodb://localhost:8127/ctpsw_b2b_eu_submsns",
+
+    "senderMail": "skillworksit@gmail.com",
+    "senderMailPswd": "nvkldrtevztbkvyv",
+    "smtp": "smtp.gmail.com",
+    "smtpPort": 465,
+    "from": "NoReply<skillworksit@gmail.com>",
+    "jwtSecretKey": "2Pa6ter$!&8J*$D-kv^N@Ctp|Prod",
+    "criptoTokenKey": "Akv12B2B#!&J*$D@^N|AK17@Ctp|Prod",
+    "dbSecretKey": "KvDB@K17!&*$D@^N|B2b#A22CTP|Prod",
+
+    "lclPath": "files",
+    "awsAccessKey": "AKIAZEHQA5VLHXOHWBUI",
+    "awsSecretKey": "${AWS_SECRET_ACCESS_KEY}",
+    "awsRegion": "us-east-1",
+    "awsBucketName": "live.ctportal",
+    "awsS3Bucket": "https://s3.us-east-1.amazonaws.com/live.ctportal/",
+    "awsS3Cklst": "payrates",
+
+    "ssnApi": "https://ctb2blvapi.skillworksit.com/oauth/ctpb2b/v1/users/auth-user/session",
+    "roleApi": "https://ctb2blvapi.skillworksit.com/usroles/ctpb2b/v1/rolesaccess/role-user",
+    "getSmtpDetailsApi": "https://ctb2blvapi.skillworksit.com/orgs/ctpb2b/v1/entities/get/smtp/details",
+
+    "createVendorApi": "https://ctb2blvapi.skillworksit.com/orgvndrs/ctpb2b/v1/create/vendor",
+    "postNtfcCreatApi": "https://ctlvapi.skillworksit.com/users/ctpeu/v1/euser/notification/create",
+
+    "apiHost": "https://ctb2blvapi.skillworksit.com/submsns/"
+}
